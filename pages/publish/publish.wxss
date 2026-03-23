@@ -1,0 +1,203 @@
+/* 发布页优化版：更清爽 + 更有层次 */
+.container {
+  min-height: 100vh;
+  padding: 20rpx 20rpx 220rpx;
+  background: linear-gradient(180deg, #f8faff 0%, #f5f7fb 100%);
+  box-sizing: border-box;
+}
+
+/* 卡片通用 */
+.image-section,
+.form-section {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  box-shadow: 0 8rpx 24rpx rgba(15, 23, 42, 0.06);
+  margin-bottom: 20rpx;
+}
+
+/* 图片区域 */
+.image-grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin: -8rpx;
+}
+
+.image-item,
+.upload-btn {
+  width: 210rpx;
+  height: 210rpx;
+  margin: 8rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+  position: relative;
+}
+
+.image-item image {
+  width: 100%;
+  height: 100%;
+  border-radius: 16rpx;
+}
+
+.delete {
+  position: absolute;
+  top: 10rpx;
+  right: 10rpx;
+  width: 38rpx;
+  height: 38rpx;
+  line-height: 38rpx;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 22rpx;
+  z-index: 2;
+}
+
+.upload-btn {
+  border: 2rpx dashed #cfd8e3;
+  background: linear-gradient(180deg, #fbfdff, #f3f7ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-btn text {
+  font-size: 26rpx;
+  color: #7a8699;
+  margin-top: 8rpx;
+}
+
+.tip {
+  margin-top: 16rpx;
+  display: block;
+  text-align: center;
+  font-size: 24rpx;
+  color: #94a3b8;
+}
+
+/* 表单 */
+.form-item {
+  margin-bottom: 34rpx;
+}
+
+.label {
+  display: block;
+  margin-bottom: 16rpx;
+  font-size: 29rpx;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.required {
+  color: #ef4444;
+}
+
+/* 输入框统一风格 */
+.title-input,
+.price-input,
+.contact-type,
+.description,
+picker,
+input,
+textarea {
+  background: #f8fafc;
+  border: 1rpx solid #e6edf5;
+  border-radius: 14rpx;
+  box-sizing: border-box;
+}
+
+.title-input {
+  padding: 18rpx 20rpx;
+  font-size: 32rpx;
+  color: #111827;
+}
+
+.price-input {
+  display: flex;
+  align-items: center;
+  padding: 10rpx 18rpx;
+}
+
+.symbol {
+  font-size: 42rpx;
+  color: #ef4444;
+  margin-right: 12rpx;
+  font-weight: 700;
+}
+
+input {
+  flex: 1;
+  font-size: 32rpx;
+  color: #111827;
+  min-height: 76rpx;
+}
+
+/* 标签 */
+.types,
+.conditions {
+  display: flex;
+  flex-wrap: wrap;
+  margin: -8rpx;
+}
+
+.type-tag,
+.tag {
+  margin: 8rpx;
+  padding: 12rpx 26rpx;
+  border-radius: 999rpx;
+  font-size: 25rpx;
+  color: #475569;
+  background: #f1f5f9;
+  border: 1rpx solid transparent;
+}
+
+.type-tag.active,
+.tag.active {
+  background: #eef4ff;
+  color: #2563eb;
+  border-color: #93c5fd;
+}
+
+/* 联系方式 */
+.contact-type {
+  padding: 18rpx;
+  margin-bottom: 16rpx;
+}
+
+.picker {
+  color: #334155;
+  font-size: 30rpx;
+}
+
+/* 描述 */
+.description {
+  min-height: 260rpx;
+  padding: 18rpx;
+  font-size: 30rpx;
+  color: #0f172a;
+}
+
+/* 底部提交按钮 */
+.submit-btn {
+  position: fixed;
+  left: 24rpx;
+  right: 24rpx;
+  bottom: 30rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  border-radius: 999rpx;
+  border: none;
+  background: linear-gradient(135deg, #ff6a3d, #ff3d54);
+  color: #fff;
+  font-size: 32rpx;
+  font-weight: 700;
+  letter-spacing: 1rpx;
+  box-shadow: 0 14rpx 28rpx rgba(255, 77, 79, 0.32);
+}
+
+.submit-btn:active {
+  transform: scale(0.98);
+  opacity: 0.95;
+}

@@ -1,0 +1,216 @@
+/* ===== 页面基调 ===== */
+page {
+  background: linear-gradient(180deg, #0f172a 0%, #111827 22%, #f4f7ff 22%, #f4f7ff 100%);
+}
+
+.container {
+  min-height: 100vh;
+  padding-bottom: 150rpx;
+  box-sizing: border-box;
+}
+
+/* ===== 轮播图 ===== */
+swiper {
+  height: 460rpx;
+  border-bottom-left-radius: 28rpx;
+  border-bottom-right-radius: 28rpx;
+  overflow: hidden;
+  box-shadow: 0 18rpx 40rpx rgba(17, 24, 39, 0.32);
+}
+
+swiper image {
+  width: 100%;
+  height: 100%;
+}
+
+/* ===== 信息卡片 ===== */
+.info {
+  margin: -30rpx 22rpx 0;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12rpx);
+  border-radius: 24rpx;
+  padding: 24rpx;
+  box-shadow: 0 12rpx 30rpx rgba(59, 130, 246, 0.12);
+  border: 1rpx solid rgba(255, 255, 255, 0.6);
+}
+
+.title-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20rpx;
+}
+
+.title-price {
+  flex: 1;
+  min-width: 0;
+}
+
+.price {
+  font-size: 56rpx;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 1rpx;
+  background: linear-gradient(135deg, #f43f5e, #fb7185);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.title {
+  margin-top: 14rpx;
+  font-size: 33rpx;
+  line-height: 1.45;
+  color: #1e293b;
+  font-weight: 700;
+  word-break: break-all;
+}
+
+/* ===== 收藏按钮（玻璃拟态） ===== */
+.favorite-btn {
+  flex-shrink: 0;
+  width: 130rpx;
+  height: 130rpx;
+  border-radius: 22rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.12), rgba(236, 72, 153, 0.12));
+  border: 1rpx solid rgba(99, 102, 241, 0.25);
+  box-shadow: 0 10rpx 24rpx rgba(99, 102, 241, 0.15);
+}
+
+.favorite-btn:active {
+  transform: scale(0.96);
+}
+
+.favorite-icon {
+  width: 44rpx;
+  height: 44rpx;
+  margin-bottom: 8rpx;
+}
+
+.favorite-text {
+  font-size: 22rpx;
+  color: #334155;
+  font-weight: 600;
+}
+
+/* ===== 参数卡片 ===== */
+.params,
+.contact,
+.seller {
+  margin: 20rpx 22rpx 0;
+  border-radius: 22rpx;
+  padding: 20rpx 22rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 24rpx rgba(15, 23, 42, 0.06);
+}
+
+.params .param {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #eef2ff;
+}
+
+.params .param:last-child {
+  border-bottom: none;
+}
+
+.label {
+  color: #64748b;
+  font-size: 26rpx;
+}
+
+.value {
+  color: #0f172a;
+  font-size: 27rpx;
+  font-weight: 600;
+  text-align: right;
+  max-width: 62%;
+  word-break: break-all;
+}
+
+/* ===== 联系方式 ===== */
+.contact .value {
+  margin-top: 14rpx;
+  max-width: 100%;
+  text-align: left;
+}
+
+.contact button {
+  margin-top: 14rpx;
+  height: 64rpx;
+  line-height: 64rpx;
+  border-radius: 14rpx;
+  border: none;
+  color: #fff;
+  font-size: 26rpx;
+  font-weight: 600;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  box-shadow: 0 8rpx 20rpx rgba(59, 130, 246, 0.3);
+}
+
+.contact button:active {
+  opacity: 0.88;
+}
+
+/* ===== 卖家信息 ===== */
+.seller text {
+  display: block;
+  color: #475569;
+  font-size: 24rpx;
+  line-height: 1.8;
+}
+
+/* ===== 底部固定栏（霓虹风） ===== */
+.fixed-bottom {
+  position: fixed;
+  left: 20rpx;
+  right: 20rpx;
+  bottom: 20rpx;
+  height: 98rpx;
+  border-radius: 20rpx;
+  padding: 0 16rpx 0 22rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(15, 23, 42, 0.92);
+  backdrop-filter: blur(10rpx);
+  box-shadow: 0 16rpx 30rpx rgba(15, 23, 42, 0.35);
+  border: 1rpx solid rgba(148, 163, 184, 0.3);
+  z-index: 999;
+}
+
+.fixed-bottom .price {
+  font-size: 42rpx;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fda4af, #fb7185);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.buy-btn {
+  width: 250rpx;
+  height: 72rpx;
+  line-height: 72rpx;
+  border-radius: 999rpx;
+  border: none;
+  color: #fff;
+  font-size: 28rpx;
+  font-weight: 700;
+  letter-spacing: 1rpx;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  box-shadow: 0 10rpx 24rpx rgba(34, 197, 94, 0.35);
+}
+
+.buy-btn:active {
+  transform: scale(0.98);
+  opacity: 0.92;
+}
